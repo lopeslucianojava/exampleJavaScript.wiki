@@ -5,3 +5,7 @@ The purpose of the example JavaScript package is to share information with other
 **1. ExampleCalculatingDaysBetweenTwoDatesWithJavaScript.html**
 
 ![image](https://user-images.githubusercontent.com/101743897/166660223-d96df647-8ff2-4aef-a9e1-e2d3006528cb.png)
+
+**2. ExampleCalculatorJavaScript.html** 
+
+![image](https://user-images.githubusercontent.com/101743897/166662314-544c4e8e-9900-42e7-9fa9-f958541f5b97.png)
